@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Uma pagina publica de exemplo para testar o PG Dashboard em um projeto real."
+    />
+    <title>Northwind Studio | Demo PG Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="siteHeader">
+      <a class="brand" href="/" aria-label="Northwind Studio">
+        <span class="brandIcon" aria-hidden="true"></span>
+        <span>Northwind Studio</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegacao principal">
+        <a href="#features">Projeto</a>
+        <a class="adminLink" href="/admin/db">Admin DB</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="heroCopy">
+          <p class="kicker">Demo publica com banco Postgres</p>
+          <h1>Qualquer app pode ganhar um painel de dados.</h1>
+          <p class="lead">
+            Esta home simula um produto comum publicado na web. O PG Dashboard
+            fica plugado como rota administrativa, pronto para consultar tabelas,
+            filtros e funcoes sem virar a interface principal do projeto.
+          </p>
+
+          <div class="actions">
+            <a class="primaryButton" href="/admin/db">Abrir /admin/db</a>
+            <a class="secondaryButton" href="#features">Ver exemplo</a>
+          </div>
+        </div>
+
+        <figure class="heroVisual">
+          <img
+            src="/hero-app-data.png"
+            alt="Ilustracao de uma aplicacao web moderna com elementos de dados"
+          />
+        </figure>
+      </section>
+
+      <section class="stats" aria-label="Indicadores da demo">
+        <div>
+          <strong>24k</strong>
+          <span>eventos analisados</span>
+        </div>
+        <div>
+          <strong>18</strong>
+          <span>tabelas conectadas</span>
+        </div>
+        <div>
+          <strong>1</strong>
+          <span>rota administrativa</span>
+        </div>
+      </section>
+
+      <section class="contentBand" id="features">
+        <div class="sectionIntro">
+          <p class="kicker">Como encaixa</p>
+          <h2>O site continua sendo seu produto. O dashboard entra nos bastidores.</h2>
+        </div>
+
+        <div class="featureGrid">
+          <article>
+            <span class="featureNumber">01</span>
+            <h3>Pagina publica</h3>
+            <p>
+              Marketing, produto, portfolio, SaaS, ferramenta interna ou qualquer
+              outro front pode viver na rota principal.
+            </p>
+          </article>
+          <article>
+            <span class="featureNumber">02</span>
+            <h3>Dados reais</h3>
+            <p>
+              A aplicacao se conecta ao Postgres, enquanto o dashboard usa a
+              mesma base para exploracao e manutencao.
+            </p>
+          </article>
+          <article>
+            <span class="featureNumber">03</span>
+            <h3>Admin isolado</h3>
+            <p>
+              O acesso ao painel fica em <strong>/admin/db</strong>, separado da
+              experiencia publica.
+            </p>
+          </article>
+        </div>
+      </section>
+
+    </main>
+  </body>
+</html>
