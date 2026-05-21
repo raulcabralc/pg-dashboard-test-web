@@ -7,15 +7,16 @@ const app = express();
 app.use(express.json());
 app.use(express.static(path.join(__dirname, "public")));
 
-const isProduction = process.env.VERCEL === "1" || process.env.NODE_ENV === "production";
+const isProduction =
+  process.env.VERCEL === "1" || process.env.NODE_ENV === "production";
 const dashboardSsl = isProduction ? { rejectUnauthorized: false } : undefined;
 
 app.use(
   "/admin/db",
   pgDashboard({
     connectionString: process.env.DATABASE_URL,
-    ssl: dashboardSsl,
-    maxConnections: isProduction ? 1 : 5,
+    ssl: { rejectUnauthorized: false },
+    maxConnections: 5,
     enableCrud: true,
     enableFunctions: true,
   }),
